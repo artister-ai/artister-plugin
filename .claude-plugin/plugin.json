@@ -1,0 +1,19 @@
+{
+  "name": "artister",
+  "displayName": "Artister",
+  "description": "Write and grow your blog with AI: keep thoughts, develop private works and draft posts under your direction. You approve every post, labelled made with AI, then post it on your own Substack.",
+  "author": {
+    "name": "Artister",
+    "email": "hello@artister.ai",
+    "url": "https://artister.ai"
+  },
+  "homepage": "https://artister.ai",
+  "license": "Proprietary",
+  "keywords": [
+    "creative projects",
+    "writing",
+    "publishing"
+  ],
+  "privacyPolicyUrl": "https://artister.ai/privacy",
+  "termsOfServiceUrl": "https://artister.ai/terms"
+}

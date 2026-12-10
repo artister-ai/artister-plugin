@@ -1,0 +1,24 @@
+{
+  "name": "artister",
+  "owner": {
+    "name": "Artister",
+    "email": "hello@artister.ai"
+  },
+  "metadata": {
+    "description": "The Artister plugin: write and grow your blog with AI."
+  },
+  "plugins": [
+    {
+      "name": "artister",
+      "source": "./",
+      "description": "Write and grow your blog with AI: keep thoughts, develop private works and draft posts under your direction. You approve every post, labelled made with AI, then post it on your own Substack.",
+      "author": {
+        "name": "Artister",
+        "email": "hello@artister.ai",
+        "url": "https://artister.ai"
+      },
+      "homepage": "https://artister.ai",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "artister": {
+      "type": "http",
+      "url": "https://artister.ai/mcp"
+    }
+  }
+}

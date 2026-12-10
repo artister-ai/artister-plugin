@@ -2,6 +2,7 @@
   "name": "artister",
   "displayName": "Artister",
   "description": "Write and grow your blog with AI: keep thoughts, develop private works and draft posts under your direction. You approve every post, labelled made with AI, then post it on your own Substack.",
+  "version": "1.0.0",
   "author": {
     "name": "Artister",
     "email": "hello@artister.ai",

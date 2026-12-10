@@ -31,6 +31,17 @@ then install **Artister** from the plugins directory.
 
 The same plugin is also a zip, for apps that take an uploaded plugin (Claude, ChatGPT): [artister.ai/install/artister-plugin.zip](https://artister.ai/install/artister-plugin.zip).
 
+## What the tools can do
+
+The connector (`https://artister.ai/mcp`, 21 tools) is a private workspace for someone's blog. In plain words, what the AI can do through it:
+
+- **Read:** list the owner's projects, posts, thoughts and works, read a project's direction, style and workflow, and check credits (`list_projects`, `get_project`, `list_posts`, `list_thoughts`, `list_works`, `get_work`, `get_credits`).
+- **Create and change:** create a project, update its direction, style or workflow, add and edit thoughts, works and post drafts (`create_project`, `update_project`, `add_thought`, `update_thought`, `add_work`, `update_work`, `add_post`, `update_draft`).
+- **Images:** make an image with AI (`generate_image`, which uses the owner's credits), or import or save one for a post (`import_image`, `save_image`).
+- **Delete:** remove a draft, a thought or a work when the owner asks (`remove_draft`, `remove_thought`, `remove_work`). A removed item is not recoverable.
+
+What no tool can do: approve or publish a post, send anything to Substack or to anyone else, pay or move money, change who has access, or delete a project. Those stay with the owner, signed in on Artister. Nothing is posted to a reader without the owner approving it first.
+
 ## What's inside
 
 ```

@@ -56,4 +56,4 @@ skills/artister/SKILL.md          the Artister skill
 
 ## Questions
 
-[hello@artister.ai](mailto:hello@artister.ai) · [Privacy](https://artister.ai/privacy) · [Terms](https://artister.ai/terms)
+[Support](https://artister.ai/support) · [Privacy](https://artister.ai/privacy) · [Terms](https://artister.ai/terms)

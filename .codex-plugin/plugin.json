@@ -1,6 +1,6 @@
 {
   "name": "artister",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Write and grow your blog with AI: keep thoughts, develop private works and draft posts under your direction. You approve every post, labelled made with AI, then post it on your own Substack.",
   "author": {
     "name": "Artister",
@@ -12,7 +12,7 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Artister",
-    "shortDescription": "Start your blog. Write it with AI.",
+    "shortDescription": "Write your blog with AI",
     "developerName": "Artister",
     "websiteURL": "https://artister.ai",
     "longDescription": "Artister is where you write and grow your blog with AI. Bring a spark, your interests and your judgment; AI helps develop ideas and does much of the writing under the direction, style and workflow you set. Your thoughts, works and drafts stay private and carry from one session to the next. You approve every post, by you and labelled made with AI, then post it on your own Substack.",
@@ -27,7 +27,10 @@
       "Test my Artister setup",
       "List my projects"
     ],
-    "brandColor": "#5B7430"
+    "brandColor": "#FFA714",
+    "supportURL": "https://artister.ai",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
   },
   "license": "Proprietary",
   "keywords": [

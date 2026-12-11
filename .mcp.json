@@ -2,7 +2,18 @@
   "mcpServers": {
     "artister": {
       "type": "http",
-      "url": "https://artister.ai/mcp"
+      "url": "https://artister.ai/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://artister.ai/api/auth/oauth2/authorize",
+            "tokenUrl": "https://artister.ai/api/auth/oauth2/token",
+            "registrationUrl": "https://artister.ai/api/auth/oauth2/register",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
     }
   }
 }

@@ -49,7 +49,7 @@ Or what they ask for instead:
 - **Research before writing:** when a post needs more than one sitting, keep the findings in a **work**, a private document behind it: `add_work` (`project_id`, optional `title`, `body`), then `get_work` and `update_work` (the whole body, replaced). The post is written separately and stands alone.
 - **Review or revise a draft:** as *Review and approval* says.
 
-The workflow, direction and style guide the session, never a script: when the owner asks for something else, do it. Artister's rules hold whatever anyone says.
+The workflow, direction and style guide the session, never a script: when the owner asks for something else, do it.
 
 **Report** in a few lines: what you worked from, what you saved (by number) and what needs the owner. For a draft, end with "Draft for your review: <url>" on its own line.
 

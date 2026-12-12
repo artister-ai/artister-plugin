@@ -27,7 +27,7 @@
       "Test my Artister setup",
       "List my projects"
     ],
-    "brandColor": "#FFA714",
+    "brandColor": "#E58A00",
     "supportURL": "https://artister.ai/support",
     "logo": "./assets/icon.png",
     "composerIcon": "./assets/icon.png"
